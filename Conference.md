@@ -8,15 +8,15 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen.
 ##Events
    Name    | Parameter | Beschreibung
 ---------- | --------- | ------------
- NeuePM_Raised | [[Conference|Conference]], List\<[[Message|Conference#Message]]\> | Wird aufgerufen wenn eine neue Nachricht in der Konferenz vorhanden ist. (Wird nur abgerufen wenn die [[Aktiv-Eigenschaft|Conference#Eigenschaften]] true ist)
+ NeuePM_Raised | [[Conference|Conference]], List\<[[Message|Conference#message]]\> | Wird aufgerufen wenn eine neue Nachricht in der Konferenz vorhanden ist. (Wird nur abgerufen wenn die [[Aktiv-Eigenschaft|Conference#eigenschaften]] true ist)
  
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  Aktiv | `bool` | Gibt einen Wert an, ob die Privatnachrichten in einem bestimmten Intervall abgerufen werden, oder legt diesen fest.
  ID | `int` | Gibt die ID der Konferenz zurück.
- Nachrichten | List\<[[Message|Conference#Message]]\> | Gibt die letzten Nachrichten in der Konferenz zurück.
- Teilnehmer | List\<[[User|User]]\> | Gibt alle Teilnehmer der Konferenz zurück. ([[initConference()|Conference#Methoden]] muss dafür zunächst einmal aufgerufen werden)
+ Nachrichten | List\<[[Message|Conference#message]]\> | Gibt die letzten Nachrichten in der Konferenz zurück.
+ Teilnehmer | List\<[[User|User]]\> | Gibt alle Teilnehmer der Konferenz zurück. ([[initConference()|Conference#methoden]] muss dafür zunächst einmal aufgerufen werden)
  Titel | `string` | Gibt den Titel der Konferenz zurück.
 
 ##Methoden
