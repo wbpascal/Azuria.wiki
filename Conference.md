@@ -1,4 +1,4 @@
-Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen.
+Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispiel, wie man diese Klasse benutzten kann wird in Kürze hochgeladen.
 
 ##Konstruktoren
      Name     | Beschreibung
@@ -22,7 +22,13 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen.
 ##Methoden
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
+ alsUngelesenMarkieren() | `bool` | Markiert die Konferenz als ungelesen und gibt zurück, ob dies erfolgreich war.
+ blockEntfernen() | `bool` | Blockiert die Konferenz und gibt zurück, ob dies erfolgreich war.
+ blockHinzufuegen() | `bool` | Entblockt die Konferenz und gibt zurück, ob dies erfolgreich war.
+ favoritEntfernen() | `bool` | Entfernt die Konferenz aus den Favoriten und gibt zurück, ob dies erfolgreich war.
+ favoritHinzufuegen() | `bool` | Markiert die Konferenz als Favorit und gibt zurück, ob dies erfolgreich war.
  initConference() | `void` | Initialisiert die Konferenz.
+ istTeilnehmer(`int`, [[Senpai|Senpai]]) | `bool` | Gibt zurück, ob der [[User|User]] hinter [[Senpai|Senpai]] Zugriff zu der Konferenz hat. 
  sendeNachricht(`string`) | `void` | Sendet eine Nachricht in die Konferenz.
 
 
@@ -32,10 +38,12 @@ Die Message-Klasse repräsentiert die einzelnen Nachrichten in der Konferenz.
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
+Message([[User|User]], `int`, `string`, `int`, [[Action|Conference#action]]) | Initialisiert eine Nachricht mit dem angegebenen Senden, der Nachrichten-ID, dem Inhalt der Nachricht, das Datum der Nachricht als Unix-Zeitpunkt und die [[Action|Conference#action]], die die Nachricht ausführt.
+Message([[User|User]], `int`, `string`, `System.DateTime`, [[Action|Conference#action]]) | Initialisiert eine Nachricht mit dem angegebenen Senden, der Nachrichten-ID, dem Inhalt der Nachricht, das Datum der Nachricht als `System.DateTime` und die [[Action|Conference#action]], die die Nachricht ausführt.
 
-##Events
-   Name    | Parameter | Beschreibung
----------- | --------- | ------------
+##Action (Enumeration)
+     Name     | Beschreibung
+------------- | -------------
  
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
