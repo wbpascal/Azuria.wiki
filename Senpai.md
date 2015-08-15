@@ -1,6 +1,6 @@
 Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im folgenden findest du einen kleinen Überblick, wie sich die Klasse verwenden lässt.
 
-**Stand: 15.08.2015**
+**Stand: 15.08.2015, Commit: [30e7c86](https://github.com/InfiniteSoul/massive-octo-wookie/commit/30e7c861fe8a0bf30357334708d63a3d50036e29)**
 
 ##Konstruktoren
      Name     | Beschreibung
