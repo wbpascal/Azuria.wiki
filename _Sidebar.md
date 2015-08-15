@@ -1,1 +1,1 @@
-**Stand: 15.08.2015, Commit: [3f98407](https://github.com/InfiniteSoul/massive-octo-wookie/commit/3f98407220ebc57fb862cf511eea06980414fead)**
+**Stand: 15.08.2015, Commit: [3f98407](../../commit/3f98407220ebc57fb862cf511eea06980414fead)**
