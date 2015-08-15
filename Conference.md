@@ -3,7 +3,7 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen.
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
- Conference(`string`, `int`, [[Senpai|Senpai]] | Initialisiert eine Konferenz mit dem angegebenen Titel und ID.
+ Conference(`string`, `int`, [[Senpai|Senpai]]) | Initialisiert eine Konferenz mit dem angegebenen Titel und ID. [[Senpai|Senpai]] muss eingeloggt sein.
 
 ##Events
    Name    | Parameter | Beschreibung
@@ -13,10 +13,17 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen.
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
+ Aktiv | `bool` | Gibt einen Wert an, ob die Privatnachrichten in einem bestimmten Intervall abgerufen werden, oder legt diesen fest.
+ ID | `int` | Gibt die ID der Konferenz zurück.
+ Nachrichten | List\<[[Message|Conference#Message]]\> | Gibt die letzten Nachrichten in der Konferenz zurück.
+ Teilnehmer | List\<[[User|User]]\> | Gibt alle Teilnehmer der Konferenz zurück. ([[initConference()|Conference#Methoden]] muss dafür zunächst einmal aufgerufen werden)
+ Titel | `string` | Gibt den Titel der Konferenz zurück.
 
 ##Methoden
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
+ initConference() | `void` | Initialisiert die Konferenz.
+ sendeNachricht(`string`) | `void` | Sendet eine Nachricht in die Konferenz.
 
 
 #Message
