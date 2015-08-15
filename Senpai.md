@@ -13,7 +13,7 @@ Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im fol
  NewsNotification_Raised | [[Senpai|Senpai]], [[NewsNotificationEventArgs|NewsNotificationEventArgs]] | Wird aufgerufen, wenn neue ungelesene News vorhanden sind(30 Minuten Intervall).
  Notification_Raised | [[Senpai|Senpai]], [[NotificationEventArgs|NotificationEventArgs]] | Wird bei allen Benachrichtigungen aufgerufen(30 Minuten Intervall). Außer `UserLoggedOut_Raised`
  PMNotification_Raised | [[Senpai|Senpai]], [[PMNotificationEventArgs|PMNotificationEventArgs]] | Wird aufgerufen, wenn ungelesene Privat Nachrichten vorhanden sind(30 Minuten Intervall).
- UserLoggedOut_Raised | `object`, `EventArgs` | Wird aufgerufen, wenn die Cookies verfallen sind(30 Minuten Intervall).
+ UserLoggedOut_Raised | `object`, `System.EventArgs` | Wird aufgerufen, wenn die Cookies verfallen sind(30 Minuten Intervall).
  
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -22,7 +22,7 @@ Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im fol
  ErrHandler | [[ErrorHandler|ErrorHandler]] | Gibt den Error-Handler zurück, der benutzt wird, um Fehler in Serverantworten zu bearbeiten und frühzeitig zu erkennen.
  FriendRequests | List\<[[FriendRequestObject|FriendRequestObject]]\> | Gibt alle Freundschaftsanfragen in einer Liste zurück.
  LoggedIn | `bool` | Gibt an, ob der Benutzter noch eingeloggt ist, wird aber nicht überprüft (nur durch Timer alle 30 Minuten).
- LoginCookies | `CookieContainer` | Gibt den CookieContainer zurück, der benutzt wird, um Aktionen im eingeloggten Status auszuführen.
+ LoginCookies | `System.Net.CookieContainer` | Gibt den CookieContainer zurück, der benutzt wird, um Aktionen im eingeloggten Status auszuführen.
  Me | [[User|User]] | Gibt das Profil des Senpais zurück.
  News | List\<[[NewsObject|NewsObject]]\> | Gibt die **letzten 15 News** in einer Liste zurück.
  PrivateMessages | List\<[[PMObject|PMObject]]\> | Gibt alle Privat-Nachricht-Benachrichtigungen in einer Liste zurück.
