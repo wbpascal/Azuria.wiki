@@ -17,3 +17,23 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen.
 ##Methoden
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
+
+
+#Message
+Die Message-Klasse repräsentiert die einzelnen Nachrichten in der Konferenz.
+
+##Konstruktoren
+     Name     | Beschreibung
+------------- | -------------
+
+##Events
+   Name    | Parameter | Beschreibung
+---------- | --------- | ------------
+ 
+##Eigenschaften
+   Name    | Rückgabetyp | Beschreibung
+---------- | ----------- | ------------
+
+##Methoden
+   Name    | Rückgabetyp | Beschreibung
+---------- | ----------- | ------------
