@@ -1,6 +1,5 @@
 Die User Klasse repräsentiert einen Proxer-Benutzter. Mithilfe dieser Klasse kann man alle Informationen von dessen Profil abrufen. Sie kann aber auch das System im Falle eines Chats repräsentieren.
 
-**Stand: 15.08.2015, Commit: [3f98407](https://github.com/InfiniteSoul/massive-octo-wookie/commit/3f98407220ebc57fb862cf511eea06980414fead)**
 
 ##Konstruktoren
      Name     | Beschreibung
