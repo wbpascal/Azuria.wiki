@@ -1,3 +1,5 @@
+In den NotificationObject-Klassen stehen alle genaueren Informationen zu den jeweiligen Benachrichtigungen.
+
 > 1. [[INotificationObject (Interface)|NotificationObjects#inotificationobject-interface]]  
 >    1.1. [[Eigenschaften|NotificationObjects#eigenschaften]]
 > 2. [[NotificationObjectType (Enum)|NotificationObjects#notificationobjecttype-enum]]
