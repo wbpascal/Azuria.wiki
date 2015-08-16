@@ -38,10 +38,6 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ***
 
 #AMNotificationEventArgs : _INotificationEventArgs_
-##Konstruktoren
-     Name     | Beschreibung
-------------- | -------------
- AMNotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse.
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -52,10 +48,6 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ***
 
 #FriendNotificationEventArgs : _INotificationEventArgs_
-##Konstruktoren
-     Name     | Beschreibung
-------------- | -------------
- NotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse.
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -66,10 +58,6 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ***
 
 #NewsNotificationEventArgs : _INotificationEventArgs_
-##Konstruktoren
-     Name     | Beschreibung
-------------- | -------------
- NotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse.
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -80,10 +68,6 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ***
 
 #PMNotificationEventArgs : _INotificationEventArgs_
-##Konstruktoren
-     Name     | Beschreibung
-------------- | -------------
- NotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse.
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
