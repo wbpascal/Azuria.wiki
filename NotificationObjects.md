@@ -40,7 +40,7 @@
 
 ***
 
-#FriendNotificationEventArgs : _INotificationEventArgs_
+#FriendRequestObject : _INotificationObject_
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -49,7 +49,7 @@
 
 ***
 
-#NewsNotificationEventArgs : _INotificationEventArgs_
+#NewsObject : _INotificationObject_
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -58,7 +58,7 @@
 
 ***
 
-#PMNotificationEventArgs : _INotificationEventArgs_
+#PMObject : _INotificationObject_
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
