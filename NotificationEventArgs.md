@@ -23,17 +23,18 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
-
+ NotificationCount | `int` | Gibt die Anzahl der Benachrichtigungen zurück
+ Type | NotificationEventArgsType | Gibt den Typ der Benachrichtigung zurück
 
 ***
 
 #NotificationEventArgsType _(Enum)_
      Name     | Beschreibung
 ------------- | -------------
- AnimeManga | 
- Friend | 
- News | 
- PrivateMessage | 
+ AnimeManga | Repräsentiert AMNotificationEventArgs
+ Friend | Repräsentiert FriendNotificationEventArgs
+ News | Repräsentiert NewsNotificationEventArgs
+ PrivateMessage | Repräsentiert PMNotificationEventArgs
 
 ***
 
@@ -41,7 +42,7 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
- AMNotificationEventArgs(`int`) | Der Standard-Konstruktor der Klasse
+ AMNotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -54,7 +55,7 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
- NotificationEventArgs(`int`) | Der Standard-Konstruktor der Klasse
+ NotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -67,7 +68,7 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
- NotificationEventArgs(`int`) | Der Standard-Konstruktor der Klasse
+ NotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
@@ -80,7 +81,7 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
- NotificationEventArgs(`int`) | Der Standard-Konstruktor der Klasse
+ NotificationEventArgs(`int`, [[Senpai|Senpai]]) | Der Standard-Konstruktor der Klasse
 
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
