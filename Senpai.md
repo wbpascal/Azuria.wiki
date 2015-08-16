@@ -28,7 +28,7 @@ Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im fol
 ---------- | ----------- | ------------
  AnimeMangaUpdate | List\<[[AnimeMangaUpdateObject|AnimeMangaUpdateObject]]\>  | Gibt alle Anime und Manga Benachrichtigungen in einer Liste zurück.
  FriendRequests | List\<[[FriendRequestObject|FriendRequestObject]]\> | Gibt alle Freundschaftsanfragen in einer Liste zurück.
- LoggedIn | `bool` | Gibt an, ob der Benutzter noch eingeloggt ist, wird aber nicht überprüft (nur durch Timer alle 30 Minuten).
+ LoggedIn | `bool` | Gibt an, ob der Benutzter noch eingeloggt ist, wird aber nicht immer überprüft (nur durch Timer alle 30 Minuten).
  LoginCookies | `System.Net.CookieContainer` | Gibt den CookieContainer zurück, der benutzt wird, um Aktionen im eingeloggten Status auszuführen.
  Me | [[User|User]] | Gibt das Profil des Senpais zurück.
  News | List\<[[NewsObject|NewsObject]]\> | Gibt die **letzten 15 News** in einer Liste zurück.
