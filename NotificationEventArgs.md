@@ -1,9 +1,9 @@
 Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus eine Benachrichtigung empfangen wird. Im folgenden wird auf jede Klasse genauer eingegangen.
 
-> 1. [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs]]  
+> 1. [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]]  
 >    1.1. [[Konstruktoren|NotificationEventArgs#konstruktoren]]   
 >    1.3. [[Eigenschaften|NotificationEventArgs#eigenschaften]]
-> 2. [[NotificationEventArgsType (Enum)|NotificationEventArgs]]
+> 2. [[NotificationEventArgsType (Enum)|NotificationEventArgs-enum]]
 > 3. [[AMNotificationEventArgs|NotificationEventArgs#amnotificationeventargs]]  
 >    3.1. [[Konstruktoren|NotificationEventArgs#konstruktoren-1]]   
 >    3.3. [[Eigenschaften|NotificationEventArgs#eigenschaften-1]]
