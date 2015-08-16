@@ -1,0 +1,17 @@
+> 1. [[NotificationEventArgs|NotificationEventArgs#notificationeventargs]]  
+>    1.1. [[Konstruktoren|NotificationEventArgs#konstruktoren]]   
+>    1.3. [[Eigenschaften|NotificationEventArgs#eigenschaften]]
+> 2. [[AMNotificationEventArgs|NotificationEventArgs#amnotificationeventargs]]  
+>    2.1. [[Konstruktoren|NotificationEventArgs#konstruktoren-1]]   
+>    2.3. [[Eigenschaften|NotificationEventArgs#eigenschaften-1]]
+> 3. [[FriendNotificationEventArgs|NotificationEventArgs#konstruktoren]]  
+>    3.1. [[Konstruktoren|NotificationEventArgs#konstruktoren-2]]   
+>    3.3. [[Eigenschaften|NotificationEventArgs#eigenschaften-2]]
+> 4. [[FriendNotificationEventArgs|NotificationEventArgs#konstruktoren]]  
+>    4.1. [[Konstruktoren|NotificationEventArgs#konstruktoren-3]]   
+>    4.3. [[Eigenschaften|NotificationEventArgs#eigenschaften-3]]
+> 5. [[FriendNotificationEventArgs|NotificationEventArgs#konstruktoren]]  
+>    5.1. [[Konstruktoren|NotificationEventArgs#konstruktoren-3]]   
+>    5.3. [[Eigenschaften|NotificationEventArgs#eigenschaften-3]]
+
+***
