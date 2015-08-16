@@ -1,5 +1,13 @@
 Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im folgenden findest du einen kleinen Überblick, wie sich die Klasse verwenden lässt.
 
+> 1. [[Konstruktoren|Senpai#konstruktoren]]
+> 2. [[Events|Senpai#events]]
+> 3. [[Eigenschaften|Senpai#eigenschaften]]
+> 4. [[Methoden|Senpai#methoden]]
+
+
+***
+
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
