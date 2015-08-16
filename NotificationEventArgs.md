@@ -43,7 +43,7 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  Alle geerbten von [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] 
- Benachrichtigungen | List\<[[AnimeMangaUpdateObject|NotificationObjects]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
+ Benachrichtigungen | List\<[[AnimeMangaUpdateObject|NotificationObjects#animemangaupdateobject--inotificationobject]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
 
 ***
 
@@ -53,7 +53,7 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  Alle geerbten von [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] 
- Benachrichtigungen | List\<[[FriendRequestObject|NotificationObjects]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
+ Benachrichtigungen | List\<[[FriendRequestObject|NotificationObjects#friendrequestobject--inotificationobject]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
 
 ***
 
@@ -63,7 +63,7 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  Alle geerbten von [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] 
- Benachrichtigungen | List\<[[NewsObject|NotificationObjects]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
+ Benachrichtigungen | List\<[[NewsObject|NotificationObjects#newsobject--inotificationobject]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
 
 ***
 
@@ -73,4 +73,4 @@ Die NotificationEventArgs-Klassen werden immer benutzt, wenn von Proxer.me aus e
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  Alle geerbten von [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] | siehe [[INotificationEventArgs (Interface)|NotificationEventArgs#inotificationeventargs-interface]] 
- Benachrichtigungen | List\<[[PMObject|NotificationObjects]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
+ Benachrichtigungen | List\<[[PMObject|NotificationObjects#pmobject--inotificationobject]]\> | Gibt alle Benachrichtigungs-Objekte der bestimmten Klasse zurück (egal ob sie mit dem Event zusammenhängen oder schon älter sind). 
