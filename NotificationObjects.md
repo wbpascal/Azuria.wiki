@@ -37,6 +37,10 @@
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  Alle geerbten von [[INotificationObject (Interface)|NotificationObjects#inotificationobject-interface]] | siehe [[INotificationObject (Interface)|NotificationObjects#inotificationobject-interface]] | siehe [[INotificationObject (Interface)|NotificationObjects#inotificationobject-interface]] 
+ ID | `int` | Gibt die ID von dem Anime/Manga zurück, zu dem die Benachrichtigung gehört.
+ Link | `System.Uri` | Gibt den Link zu dem Anime/Manga zurück, zu dem die Benachrichtigung gehört.
+ Name | `string` | Gibt den Namen des Anime/Manga zurück, zu dem die Benachrichtigung gehört.
+ Number | `int` | Gibt die Nummer der Episode/des Kapitels zurück, die in der Benachrichtigung erwähnt wird. 
 
 ***
 
