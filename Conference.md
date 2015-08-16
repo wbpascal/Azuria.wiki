@@ -1,5 +1,17 @@
 Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispiel, wie man diese Klasse benutzten kann wird in Kürze hochgeladen.
 
+> 1. [[Konstruktoren|Conference#konstruktoren]]
+> 2. [[Events|Conference#events]]
+> 3. [[Eigenschaften|Conference#eigenschaften]]
+> 4. [[Methoden|Conference#methoden]]
+> 5. [[Message-Klasse|Conference#message]]  
+>    5.1. [[Konstruktoren|Conference#konstruktoren-1]]  
+>    5.2. [[Action (Enumeration)|Conference#action-enumeration]]  
+>    5.3. [[Eigenschaften|Conference#eigenschaften-1]]
+
+
+***
+
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
