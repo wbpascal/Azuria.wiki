@@ -16,11 +16,11 @@ Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im fol
 ##Events
    Name    | Parameter | Beschreibung
 ---------- | --------- | ------------
- AMUpdateNotification_Raised | [[Senpai|Senpai]], [[AMNotificationEventArgs|NotificationEventArgs#amnotificationeventargs]] | Wird aufgerufen, wenn neue Anime Folgen oder Manga Kapitel vorhanden sind(30 Minuten Intervall).
- FriendNotification_Raised | [[Senpai|Senpai]], [[FriendNotificationEventArgs|NotificationEventArgs#friendnotificationeventargs]] | Wird aufgerufen, wenn eine neue Freundschaftsanfrage aussteht(30 Minuten Intervall).
- NewsNotification_Raised | [[Senpai|Senpai]], [[NewsNotificationEventArgs|NotificationEventArgs#newsnotificationeventargs]] | Wird aufgerufen, wenn neue ungelesene News vorhanden sind(30 Minuten Intervall).
- Notification_Raised | [[Senpai|Senpai]], [[NotificationEventArgs|NotificationEventArgs#notificationeventargs]] | Wird bei allen Benachrichtigungen aufgerufen(30 Minuten Intervall). Außer `UserLoggedOut_Raised`
- PMNotification_Raised | [[Senpai|Senpai]], [[PMNotificationEventArgs|NotificationEventArgs#pmnotificationeventargs]] | Wird aufgerufen, wenn ungelesene Privat Nachrichten vorhanden sind(30 Minuten Intervall).
+ AMUpdateNotification_Raised | [[Senpai|Senpai]], [[AMNotificationEventArgs|NotificationEventArgs#amnotificationeventargs]] | Wird aufgerufen, wenn neue Anime Folgen oder Manga Kapitel vorhanden sind(15 Minuten Intervall).
+ FriendNotification_Raised | [[Senpai|Senpai]], [[FriendNotificationEventArgs|NotificationEventArgs#friendnotificationeventargs]] | Wird aufgerufen, wenn eine neue Freundschaftsanfrage aussteht(15 Minuten Intervall).
+ NewsNotification_Raised | [[Senpai|Senpai]], [[NewsNotificationEventArgs|NotificationEventArgs#newsnotificationeventargs]] | Wird aufgerufen, wenn neue ungelesene News vorhanden sind(15 Minuten Intervall).
+ Notification_Raised | [[Senpai|Senpai]], [[NotificationEventArgs|NotificationEventArgs#notificationeventargs]] | Wird bei allen Benachrichtigungen aufgerufen(15 Minuten Intervall). Außer `UserLoggedOut_Raised`
+ PMNotification_Raised | [[Senpai|Senpai]], [[PMNotificationEventArgs|NotificationEventArgs#pmnotificationeventargs]] | Wird aufgerufen, wenn ungelesene Privat Nachrichten vorhanden sind(15 Minuten Intervall).
  UserLoggedOut_Raised | `object`, `System.EventArgs` | Wird aufgerufen, wenn die Cookies verfallen sind(30 Minuten Intervall).
  
 ##Eigenschaften
