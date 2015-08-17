@@ -40,3 +40,4 @@ Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im fol
  checkLogin() | `bool` | Checkt per API, ob der Benutzer eingeloggt ist.
  initNotifications() | `void` | Initialisiert die Benachrichtigungen. Muss aufgerufen werden, damit die Benachrichtigungen aktiv werden.
  login(string, string) | `bool` | Loggt den Benutzer ein.
+ forcePropertyReload() | `void` | Wenn man unbedingt möchte, dass die Eigenschaften aktualisiert werden.
