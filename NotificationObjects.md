@@ -28,10 +28,10 @@ In den NotificationObject-Klassen stehen alle genaueren Informationen zu den jew
 #NotificationObjectType _(Enum)_
      Name     | Beschreibung
 ------------- | -------------
- AnimeManga | Repräsentiert [[AnimeMangaUpdateObject|NotificationObjects#amnotificationeventargs--inotificationobject]].
- Friend | Repräsentiert [[FriendRequestObject|NotificationObjects#friendnotificationeventargs--inotificationobject]].
- News | Repräsentiert [[NewsObject|NotificationObjects#newsnotificationeventargs--inotificationobject]].
- PrivateMessage | Repräsentiert [[PMObject|NotificationObjects#pmnotificationeventargs--inotificationobject]].
+ AnimeManga | Repräsentiert [[AnimeMangaUpdateObject|NotificationObjects#animemangaupdateobject--inotificationobject]].
+ Friend | Repräsentiert [[FriendRequestObject|NotificationObjects#friendrequestobject--inotificationobject]].
+ News | Repräsentiert [[NewsObject|NotificationObjects#newsobject--inotificationobject]].
+ PrivateMessage | Repräsentiert [[PMObject|NotificationObjects#pmobject--inotificationobject]].
 
 ***
 
@@ -55,7 +55,7 @@ In den NotificationObject-Klassen stehen alle genaueren Informationen zu den jew
 ---------- | ----------- | ------------
  Alle geerbten von [[INotificationObject (Interface)|NotificationObjects#inotificationobject-interface]] | siehe [[INotificationObject (Interface)|NotificationObjects#inotificationobject-interface]] | siehe [[INotificationObject (Interface)|NotificationObjects#inotificationobject-interface]]
  Date | `System.DateTime` | Gibt das Datum der Freundschaftsanfrage zurück.
- Description | `string` | Gibt die aktuelle Beschreibung des Benutzers zurück, die du in deinem Profil festgelegt hast. **(ACHTUNG: Dies kann auch nicht vorhanden sein)**
+ Description | `string` | Gibt die aktuelle Beschreibung des Benutzers zurück, die du in deinem Profil festgelegt hast. **(ACHTUNG: Diese kann auch nicht vorhanden sein)**
  ID | `int` | Gibt dir ID zurück von demjenigem, der dir die Freundschaftsanfrage gesendet hat.
  Online | `bool` | Gibt an, ob der Benutzer aktuell online ist.
  UserName | `string` | Gibt den Benutzername zurück von demjenigem, der dir die Freundschaftsanfrage gesendet hat.
