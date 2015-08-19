@@ -35,8 +35,8 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispie
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  alsUngelesenMarkieren() | `bool` | Markiert die Konferenz als ungelesen und gibt zurück, ob dies erfolgreich war.
- blockEntfernen() | `bool` | Blockiert die Konferenz und gibt zurück, ob dies erfolgreich war.
- blockHinzufuegen() | `bool` | Entblockt die Konferenz und gibt zurück, ob dies erfolgreich war.
+ blockEntfernen() | `bool` | Entblockt die Konferenz und gibt zurück, ob dies erfolgreich war.
+ blockHinzufuegen() | `bool` | Blockiert die Konferenz und gibt zurück, ob dies erfolgreich war.
  favoritEntfernen() | `bool` | Entfernt die Konferenz aus den Favoriten und gibt zurück, ob dies erfolgreich war.
  favoritHinzufuegen() | `bool` | Markiert die Konferenz als Favorit und gibt zurück, ob dies erfolgreich war.
  initConference() | `void` | Initialisiert die Konferenz.
