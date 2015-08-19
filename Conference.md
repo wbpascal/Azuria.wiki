@@ -49,12 +49,6 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispie
 #Message
 Die Message-Klasse repräsentiert die einzelnen Nachrichten in der Konferenz.
 
-##Konstruktoren
-     Name     | Beschreibung
-------------- | -------------
-Message([[User|User]], `int`, `string`, `int`, [[Action|Conference#action-enumeration]]) | Initialisiert eine Nachricht mit dem angegebenen Senden, der Nachrichten-ID, dem Inhalt der Nachricht, das Datum der Nachricht als Unix-Zeitpunkt und die [[Action|Conference#action-enumeration]], die die Nachricht ausführt.
-Message([[User|User]], `int`, `string`, `System.DateTime`, [[Action|Conference#action-enumeration]]) | Initialisiert eine Nachricht mit dem angegebenen Senden, der Nachrichten-ID, dem Inhalt der Nachricht, das Datum der Nachricht als `System.DateTime` und die [[Action|Conference#action-enumeration]], die die Nachricht ausführt.
-
 ##Action (Enumeration)
      Name     | Beschreibung
 ------------- | -------------
