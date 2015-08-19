@@ -15,7 +15,7 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispie
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
- Conference(`string`, `int`, [[Senpai|Senpai]]) | Initialisiert eine Konferenz mit dem angegebenen Titel und ID. [[Senpai|Senpai]] muss eingeloggt sein.
+ Conference(`int`, [[Senpai|Senpai]]) | Initialisiert eine Konferenz mit dem angegebenen Titel und ID. [[Senpai|Senpai]] muss eingeloggt sein.
 
 ##Events
    Name    | Parameter | Beschreibung
@@ -27,9 +27,10 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispie
 ---------- | ----------- | ------------
  Aktiv | `bool` | Gibt einen Wert an, ob die Privatnachrichten in einem bestimmten Intervall abgerufen werden, oder legt diesen fest.
  ID | `int` | Gibt die ID der Konferenz zurück.
+ Leiter | [[User|User]] | Gibt den Leiter der Konferenz zurück ([[initConference()|Conference#methoden]] muss dafür zunächst einmal aufgerufen werden)
  Nachrichten | List\<[[Message|Conference#message]]\> | Gibt die letzten Nachrichten in der Konferenz zurück.
  Teilnehmer | List\<[[User|User]]\> | Gibt alle Teilnehmer der Konferenz zurück. ([[initConference()|Conference#methoden]] muss dafür zunächst einmal aufgerufen werden)
- Titel | `string` | Gibt den Titel der Konferenz zurück.
+ Titel | `string` | Gibt den Titel der Konferenz zurück. ([[initConference()|Conference#methoden]] muss dafür zunächst einmal aufgerufen werden)
 
 ##Methoden
    Name    | Rückgabetyp | Beschreibung
@@ -40,8 +41,7 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispie
  favoritEntfernen() | `bool` | Entfernt die Konferenz aus den Favoriten und gibt zurück, ob dies erfolgreich war.
  favoritHinzufuegen() | `bool` | Markiert die Konferenz als Favorit und gibt zurück, ob dies erfolgreich war.
  initConference() | `void` | Initialisiert die Konferenz.
- istTeilnehmer(`int`, [[Senpai|Senpai]]) | `bool` | Gibt zurück, ob der [[User|User]] hinter [[Senpai|Senpai]] Zugriff zu der Konferenz hat. 
- sendeNachricht(`string`) | `void` | Sendet eine Nachricht in die Konferenz.
+ sendeNachricht(`string`) | `void` | Sendet eine Nachricht in die Konferenz und gibt zurück, ob dies erfolgreich war.
 
 
 ***
