@@ -38,6 +38,8 @@ Die Senpai-Klasse ist die Klasse, um die sich das meiste Geschehen dreht. Im fol
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
  checkLogin() | `bool` | Checkt per API, ob der Benutzer eingeloggt ist.
+ forcePropertyReload() | `void` | Nach dem Aufruf, wenn eine Eigenschaft aufgerufen wird, wird dessen Wert aktualisiert.
+ getAllConferences() | List\<[[Conference|Conference]]\> | Gibt alle Konferenzen des Senpais zurück. **ACHTUNG:** Bei den Konferenzen muss noch initConference() aufgerufen werden!
  initNotifications() | `void` | Initialisiert die Benachrichtigungen. Muss aufgerufen werden, damit die Benachrichtigungen aktiv werden.
  login(string, string) | `bool` | Loggt den Benutzer ein.
  forcePropertyReload() | `void` | Wenn man unbedingt möchte, dass die Eigenschaften aktualisiert werden.
