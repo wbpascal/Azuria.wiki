@@ -27,6 +27,7 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispie
 ---------- | ----------- | ------------
  Aktiv | `bool` | Gibt einen Wert an, ob die Privatnachrichten in einem bestimmten Intervall abgerufen werden, oder legt diesen fest.
  ID | `int` | Gibt die ID der Konferenz zurück.
+ IstInitialisiert | `bool` | Gibt zurück, ob die Konferenz bereits initialisiert ist.
  Leiter | [[User|User]] | Gibt den Leiter der Konferenz zurück ([[initConference()|Conference#methoden]] muss dafür zunächst einmal aufgerufen werden)
  Nachrichten | List\<[[Message|Conference#message]]\> | Gibt die letzten Nachrichten in der Konferenz zurück.
  Teilnehmer | List\<[[User|User]]\> | Gibt alle Teilnehmer der Konferenz zurück. ([[initConference()|Conference#methoden]] muss dafür zunächst einmal aufgerufen werden)
@@ -41,6 +42,7 @@ Mit dieser Klasse lassen sich Konferenzen abrufen und weiterführen. Ein Beispie
  favoritEntfernen() | `bool` | Entfernt die Konferenz aus den Favoriten und gibt zurück, ob dies erfolgreich war.
  favoritHinzufuegen() | `bool` | Markiert die Konferenz als Favorit und gibt zurück, ob dies erfolgreich war.
  initConference() | `void` | Initialisiert die Konferenz.
+ istTeilnehmner(`int`, [[Senpai|Senpai]]) | `bool` | Gibt zurück, ob Senpai ein Teilnehmer einer Konferenz mit der bestimmten ID ist.
  sendeNachricht(`string`) | `void` | Sendet eine Nachricht in die Konferenz und gibt zurück, ob dies erfolgreich war.
 
 
