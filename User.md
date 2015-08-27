@@ -1,4 +1,4 @@
-Die User Klasse repräsentiert einen Proxer-Benutzter. Mithilfe dieser Klasse kann man alle Informationen von dessen Profil abrufen. Sie kann aber auch das System im Falle eines Chats repräsentieren.
+Die User Klasse repräsentiert einen Proxer-Benutzer. Mithilfe dieser Klasse kann man alle Informationen von dessen Profil abrufen. Sie kann aber auch das System im Falle eines Chats repräsentieren.
 
 > 1. [[Konstruktoren|User#konstruktoren]]
 > 2. [[Felder|User#felder]]
