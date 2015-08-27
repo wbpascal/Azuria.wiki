@@ -10,8 +10,7 @@ Die User Klasse repräsentiert einen Proxer-Benutzer. Mithilfe dieser Klasse kan
 ##Konstruktoren
      Name     | Beschreibung
 ------------- | -------------
- User(`string`, `int`, [[Senpai|Senpai]]) | Initialisiert die User-Klasse mit allen Standardeinstellungen.
- User(`string`, `int`, `System.Uri`, [[Senpai|Senpai]]) | Initialisiert die User-Klasse mit allen Standardeinstellungen, jedoch wird hier der Avatar schon durch die `Uri` festgelegt.
+ User(`int`, [[Senpai|Senpai]]) | Initialisiert die User-Klasse mit allen Standardeinstellungen.
 
 ##Felder
    Name    | Typ | Beschreibung
@@ -21,18 +20,19 @@ Die User Klasse repräsentiert einen Proxer-Benutzer. Mithilfe dieser Klasse kan
 ##Eigenschaften
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
- Avatar | `Uri` | Gibt den Link zu dem Avatar des Benutzers zurück. (Aktualisiert alle 5 Minuten bei Aufruf)
- Freunde | List\<[[User|User]]\> | Gibt die Freunde des Benutzers in einer Liste zurück. (Aktualisiert alle 5 Minuten bei Aufruf)
+ Avatar | `Uri` | Gibt den Link zu dem Avatar des Benutzers zurück. (**ACHTUNG:** Hat keinen Wert, bis [[initUser()|User#methoden]] aufgerufen wird)
+ Freunde | List\<[[User|User]]\> | Gibt die Freunde des Benutzers in einer Liste zurück. (**ACHTUNG:** Hat keinen Wert, bis [[initUser()|User#methoden]] aufgerufen wird)
  ID | `int` | Gibt die ID des Benutzers zurück.
- Info | `string` | Gibt die Info des Benutzers als Html-Dokument zurück.  (Aktualisiert alle 5 Minuten bei Aufruf)
- Online | `bool` | Gibt zurück, ob der Benutzter zur Zeit online ist. (Aktualisiert alle 5 Minuten bei Aufruf)
- Punkte | `int` | Gibt zurück, wie viele Punkte der Benutzter momentan hat. (Aktualisiert alle 5 Minuten bei Aufruf)
- Rang | `string` | Gibt den Rang-namen des Benutzers zurück. (Aktualisiert alle 5 Minuten bei Aufruf) 
- Status | `string` | Gibt den Status des Benutzers zurück. (Aktualisiert alle 5 Minuten bei Aufruf)
+ Info | `string` | Gibt die Info des Benutzers als Html-Dokument zurück. (**ACHTUNG:** Hat keinen Wert, bis [[initUser()|User#methoden]] aufgerufen wird)
+ Online | `bool` | Gibt zurück, ob der Benutzter zur Zeit online ist. (**ACHTUNG:** Hat keinen Wert, bis [[initUser()|User#methoden]] aufgerufen wird)
+ Punkte | `int` | Gibt zurück, wie viele Punkte der Benutzter momentan hat. (**ACHTUNG:** Hat keinen Wert, bis [[initUser()|User#methoden]] aufgerufen wird)
+ Rang | `string` | Gibt den Rang-namen des Benutzers zurück. (**ACHTUNG:** Hat keinen Wert, bis [[initUser()|User#methoden]] aufgerufen wird)
+ Status | `string` | Gibt den Status des Benutzers zurück. (**ACHTUNG:** Hat keinen Wert, bis [[initUser()|User#methoden]] aufgerufen wird)
  UserName | `string` | Gibt den Benutzernamen des Benutzers zurück.
 
 ##Methoden
    Name    | Rückgabetyp | Beschreibung
 ---------- | ----------- | ------------
- getUNameFromID(`int`) | `string` | Gibt den Benutzernamen eines Benutzers mit der spezifizierten ID zurück
+ getUNameFromID(`int`) | `string` | **[statisch]** Gibt den Benutzernamen eines Benutzers mit der spezifizierten ID zurück
+ initUser() | `void` | Initialisiert die [[Eigenschaften|User#eigenschaften]] der Klasse. Kann auch erneut aufgerufen werden um die Werte zu aktualisieren.
  isUserFriendOf([[User|User]], [[User|User]]) | `bool` | **[statisch]** Gibt zurück, ob die beiden [[User|User]] Freunde sind.
